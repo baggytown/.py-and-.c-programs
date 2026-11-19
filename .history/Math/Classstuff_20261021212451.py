@@ -1,0 +1,4 @@
+import math
+no=int(input("Enter a Number "))
+print(math.sqrt(no))
+print(math.pow(no,))

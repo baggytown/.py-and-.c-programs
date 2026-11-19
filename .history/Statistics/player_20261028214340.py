@@ -1,0 +1,2 @@
+import statistics as st
+player=[20,60,70,90,]

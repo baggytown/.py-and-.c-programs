@@ -1,0 +1,13 @@
+import math
+import random
+try:
+    end=0
+    print("Welcome To The Greatest Math Quiz In The World")
+    while end != 4:
+        firstnum=random.randint(1,100)
+        secondnum=random.randint(1,100)
+        opera=random.randint(1,4)
+        if opera==1:
+            print(f"Solve this: {firstnum}+ )
+except:
+    print("thank you")

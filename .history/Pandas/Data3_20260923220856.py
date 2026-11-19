@@ -1,0 +1,6 @@
+import pandas as pd
+
+data= {
+    'Name':['Wodden Sword','Summebrander','silver sword']
+    'Price':['']
+}

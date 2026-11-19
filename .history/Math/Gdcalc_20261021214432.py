@@ -1,0 +1,5 @@
+import math
+leave=0
+while leave != 3:
+    ty=int(input("IF you want Area then press one Other wise for peimeter press 2"))
+    thing=int(input)

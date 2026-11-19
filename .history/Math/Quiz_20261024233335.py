@@ -1,0 +1,34 @@
+import random
+import
+try:
+    print("Welcome To The Greatest Math Quiz In The World")
+    end = int(input("How many questions? "))
+    
+    # Using a loop to run exactly the number of times the user requested
+    for i in range(end):
+        firstnum = random.randint(1, 100)
+        secondnum = random.randint(1, 100)
+        opera = random.randint(1, 2)  # Simplified to 1 or 2 since you have + and -
+        
+        # 1. Addition Question
+        if opera == 1:
+            p = int(input(f"Solve this: {firstnum} + {secondnum} = "))
+            m = firstnum + secondnum
+            if p == m:
+                print("Correct!!!\n")
+            else:
+                print(f"Incorrect. The correct answer was {m}.\n")
+                
+        # 2. Subtraction Question
+        elif opera == 2:
+            p = int(input(f"Solve this: {firstnum} - {secondnum} = "))
+            m = firstnum - secondnum
+            if p == m:
+                print("Correct!!!\n")
+            else:
+                print(f"Incorrect. The correct answer was {m}.\n")
+
+except ValueError:
+    print("Please enter a valid number!")
+except Exception as e:
+    print(f"An error occurred: {e}")

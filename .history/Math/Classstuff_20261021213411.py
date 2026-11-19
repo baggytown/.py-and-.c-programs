@@ -1,0 +1,12 @@
+import math
+no=25
+print(math.sqrt(no))
+print(math.pow(no,2))
+print(math.factorial(no))
+print(math.ceil(no))
+print(math.floor(no))
+print(math.fabs(no))
+print(math.fmod(no,20))
+print(math.gcd(no,30))
+print(math.lcm(no,345))
+print(math.prod(no))

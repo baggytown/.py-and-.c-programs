@@ -1,0 +1,2 @@
+import statistics as st
+o=[2,4,50,3]

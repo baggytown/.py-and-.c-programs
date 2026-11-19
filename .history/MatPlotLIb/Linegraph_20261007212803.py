@@ -1,0 +1,5 @@
+import pandas as pd
+import matplotlib.pyplot as plt
+data = {"student":["A","B","C","D","E"],
+        "marks":[100,97,68,24,67]}
+df=pd.Data

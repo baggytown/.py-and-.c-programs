@@ -1,0 +1,2 @@
+import numpy as np
+first=np.array([90,57,54,256,])

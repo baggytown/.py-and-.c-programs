@@ -1,10 +1,9 @@
 import pandas as pd
 
-
 data = {
-    'Name': ['Alice', 'Bob', 'Charlie', 'Diana'],
-    'Department': ['HR', 'IT', 'IT', 'Finance'],
-    'Salary': [60000, 85000, 90000, 75000]
+    "Name": ["Alice", "Bob", "Charlie", "Diana"],
+    "Department": ["HR", "IT", "IT", "Finance"],
+    "Salary": [60000, 85000, 90000, 75000],
 }
 
 

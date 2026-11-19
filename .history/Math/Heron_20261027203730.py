@@ -1,0 +1,4 @@
+import math
+o=30
+t=40
+p=
