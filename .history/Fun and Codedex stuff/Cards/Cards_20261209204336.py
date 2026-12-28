@@ -1,0 +1,8 @@
+import random
+
+print("=====")
+print("Housie")
+print("=====")
+endgame=0
+while endgame != 1:
+    level=int(input("What level would you like to play: 1. Quick 5, first person to cross out 5 numbers wins, 2.Rowwise numbers, if you get a row on the top, middle or bottum, you win, or 3. "))

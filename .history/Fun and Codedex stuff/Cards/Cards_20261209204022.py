@@ -1,0 +1,8 @@
+import random
+
+print("=====")
+print("Housie")
+print("=====")
+endgame=0
+while endgame != 1:
+    print()

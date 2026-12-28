@@ -1,0 +1,5 @@
+class Employee:
+    def __init__(self,empid,name,salary):
+        self.empid = empid
+        self.name = name
+        

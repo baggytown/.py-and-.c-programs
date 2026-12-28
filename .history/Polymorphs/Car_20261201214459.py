@@ -1,0 +1,21 @@
+class Car:
+    def __init__(self,brand,name,salary):
+        self.brand = brand
+        self.name = name
+        self.salary = salary
+    def display(self):
+        print("Car i:", self.brand)
+        print("Car name:",self.name)
+        print("Car Salary:",self.salary)
+    def __del__(self):
+        print("Car object has been destroyed")
+car1 = Car(101,"Rahul",3000)
+car2 = Car(102,"Priya",5000)
+car3 = Car(103,"Siya",7000)
+print("Car Details")
+print("---------------------------------")
+car1.display()
+print("---------------------------------")
+car2.display()
+print("---------------------------------")
+car3.display()
